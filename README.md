@@ -13,13 +13,11 @@ I focus on cloud infrastructure, infrastructure as code, and automation, with an
 
 ## 🚀 Featured Projects
 
-> **Draft placeholders:** Select three real repositories and replace the entries below before publishing. These describe suggested showcase topics, not verified projects.
-
-| Project to select | What to highlight | Relevant stack |
-| :--- | :--- | :--- |
-| **AWS infrastructure with Terraform** | Infrastructure design, reusable modules, and deployment instructions. | AWS · Terraform · HCL |
-| **IoT and cloud integration** | Device connectivity, data flow, and an architecture diagram. | AWS · IoT · Python |
-| **Cloud automation** | A manual task automated with code, examples, and operational benefits. | Python · GitHub · AWS |
+| Project | What it demonstrates | Stack |
+| --- | --- | --- |
+| [Cross-account S3 transfers](https://github.com/ValAug/secure-s3-deployment) | A Terraform demo that uses Lambda to copy S3 objects between AWS accounts. | Terraform · S3 · Lambda · IAM |
+| [AWS Transit Gateway lab](https://github.com/ValAug/AWS_TGW_VPC-s) | Provisions a Transit Gateway and attaches three VPCs with Terraform. | Terraform · Transit Gateway · VPC |
+| [AWS data lake lab](https://github.com/ValAug/AWS_DataLake) | Builds a log ingestion pipeline from EC2 through Firehose into S3. | Terraform · EC2 · Firehose · S3 |
 
 [Browse all repositories →](https://github.com/ValAug?tab=repositories)
 
