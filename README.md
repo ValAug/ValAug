@@ -62,15 +62,15 @@ Practical notes on cloud security, infrastructure automation, and the AWS commun
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-0%20secs-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-13-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-12-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-606.41%20thousand%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-638.14%20thousand%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 73.3 kB Used in GitHub's Storage 
+> 📦 73.4 kB Used in GitHub's Storage 
  > 
-> 🏆 633 Contributions in the Year 2026
+> 🏆 640 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -81,21 +81,21 @@ Practical notes on cloud security, infrastructure automation, and the AWS commun
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                2529 commits        █████████░░░░░░░░░░░░░░░░   37.80 % 
-🌆 Daytime                3489 commits        █████████████░░░░░░░░░░░░   52.15 % 
-🌃 Evening                652 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.75 % 
-🌙 Night                  20 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
+🌞 Morning                2568 commits        █████████░░░░░░░░░░░░░░░░   37.82 % 
+🌆 Daytime                3550 commits        █████████████░░░░░░░░░░░░   52.28 % 
+🌃 Evening                652 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.60 % 
+🌙 Night                  20 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.29 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   1167 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.44 % 
-Tuesday                  1333 commits        █████░░░░░░░░░░░░░░░░░░░░   19.93 % 
-Wednesday                1187 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.74 % 
-Thursday                 1218 commits        █████░░░░░░░░░░░░░░░░░░░░   18.21 % 
-Friday                   1182 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.67 % 
-Saturday                 430 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.43 % 
-Sunday                   173 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.59 % 
+Monday                   1181 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.39 % 
+Tuesday                  1347 commits        █████░░░░░░░░░░░░░░░░░░░░   19.84 % 
+Wednesday                1213 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.86 % 
+Thursday                 1253 commits        █████░░░░░░░░░░░░░░░░░░░░   18.45 % 
+Friday                   1193 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.57 % 
+Saturday                 430 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.33 % 
+Sunday                   173 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.55 % 
 ```
 
 
@@ -120,11 +120,11 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in HCL** 
 
 ```text
-HCL                      71 repos            ████████████████████░░░░░   79.78 % 
-Python                   12 repos            ███░░░░░░░░░░░░░░░░░░░░░░   13.48 % 
-TypeScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.25 % 
-JavaScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.25 % 
-CSS                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12 % 
+HCL                      72 repos            ████████████████████░░░░░   80.00 % 
+Python                   12 repos            ███░░░░░░░░░░░░░░░░░░░░░░   13.33 % 
+TypeScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.22 % 
+JavaScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.22 % 
+CSS                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.11 % 
 ```
 
 
@@ -134,7 +134,7 @@ CSS                      1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/ValAug/ValAug/master/assets/bar_graph.png)
 
 
- Last Updated on 29/12/2026 06:54:51 UTC
+ Last Updated on 30/12/2026 05:58:00 UTC
 <!--END_SECTION:waka-->
 
 </details>
