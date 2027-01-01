@@ -64,13 +64,13 @@ Practical notes on cloud security, infrastructure automation, and the AWS commun
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-14-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-639.74%20thousand%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-689.45%20thousand%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 73.4 kB Used in GitHub's Storage 
  > 
-> 🏆 644 Contributions in the Year 2026
+> 🏆 0 Contributions in the Year 2027
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -81,21 +81,21 @@ Practical notes on cloud security, infrastructure automation, and the AWS commun
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                2572 commits        █████████░░░░░░░░░░░░░░░░   37.85 % 
-🌆 Daytime                3551 commits        █████████████░░░░░░░░░░░░   52.26 % 
-🌃 Evening                652 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.60 % 
+🌞 Morning                2585 commits        █████████░░░░░░░░░░░░░░░░   37.88 % 
+🌆 Daytime                3567 commits        █████████████░░░░░░░░░░░░   52.27 % 
+🌃 Evening                652 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.55 % 
 🌙 Night                  20 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.29 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   1181 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.38 % 
-Tuesday                  1347 commits        █████░░░░░░░░░░░░░░░░░░░░   19.82 % 
-Wednesday                1218 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.92 % 
-Thursday                 1253 commits        █████░░░░░░░░░░░░░░░░░░░░   18.44 % 
-Friday                   1193 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.56 % 
-Saturday                 430 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.33 % 
-Sunday                   173 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.55 % 
+Monday                   1192 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.47 % 
+Tuesday                  1347 commits        █████░░░░░░░░░░░░░░░░░░░░   19.74 % 
+Wednesday                1221 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.89 % 
+Thursday                 1259 commits        █████░░░░░░░░░░░░░░░░░░░░   18.45 % 
+Friday                   1202 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.61 % 
+Saturday                 430 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.30 % 
+Sunday                   173 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.54 % 
 ```
 
 
@@ -120,11 +120,11 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in HCL** 
 
 ```text
-HCL                      73 repos            ████████████████████░░░░░   80.22 % 
-Python                   12 repos            ███░░░░░░░░░░░░░░░░░░░░░░   13.19 % 
-TypeScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.20 % 
-JavaScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.20 % 
-CSS                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.10 % 
+HCL                      74 repos            ████████████████████░░░░░   80.43 % 
+Python                   12 repos            ███░░░░░░░░░░░░░░░░░░░░░░   13.04 % 
+TypeScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.17 % 
+JavaScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.17 % 
+CSS                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.09 % 
 ```
 
 
@@ -134,7 +134,7 @@ CSS                      1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/ValAug/ValAug/master/assets/bar_graph.png)
 
 
- Last Updated on 31/12/2026 05:59:51 UTC
+ Last Updated on 01/01/2027 06:26:51 UTC
 <!--END_SECTION:waka-->
 
 </details>
